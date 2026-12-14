@@ -6,7 +6,7 @@ The app requires macOS 13 or later. It runs locally and does not need a network 
 
 ## Install
 
-Download `Agentfly-v1.4.0-universal.zip` from this repository's `downloads` directory and verify it against `downloads/SHA256SUMS-v1.4.0`. Unzip it, move `Agentfly.app` into Applications, and open it. On first launch, macOS may ask you to allow notifications. If Gatekeeper blocks the unsigned app, open it through Finder's **Open** context menu or System Settings → Privacy & Security → **Open Anyway** after verifying the checksum.
+Download `Agentfly-v1.4.0-universal.zip` and `SHA256SUMS-v1.4.0` from the [v1.4.0 release](https://github.com/AmitShe/agentfly-macos/releases/tag/v1.4.0), then verify the archive with `shasum -a 256 -c SHA256SUMS-v1.4.0`. Unzip it, move `Agentfly.app` into Applications, and open it. On first launch, macOS may ask you to allow notifications. If Gatekeeper blocks the unsigned app, open it through Finder's **Open** context menu or System Settings → Privacy & Security → **Open Anyway** after verifying the checksum.
 
 If an older Agentfly or Codex Blink is running, quit it before opening the new app. Remove its old login item if present to prevent two menu bar processes. You can add Agentfly to Login Items in System Settings.
 
